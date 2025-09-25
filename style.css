@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    color: #333;
+}
+
+.controls {
+    margin: 20px;
+}
+
+button, select {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin: 0 5px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+#grid-container {
+    display: grid;
+    grid-template-columns: repeat(50, 20px); /* Adjust columns and size as needed */
+    grid-template-rows: repeat(25, 20px);    /* Adjust rows and size as needed */
+    gap: 1px;
+    justify-content: center;
+    background-color: #ccc;
+    border: 1px solid #999;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.cell {
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border: 1px solid #eee;
+    box-sizing: border-box;
+}
+
+.cell.start {
+    background-color: #4CAF50; /* Green */
+}
+
+.cell.end {
+    background-color: #f44336; /* Red */
+}
+
+.cell.wall {
+    background-color: #333; /* Dark Grey */
+    animation: wall-animation 0.3s ease-out;
+}
+
+.cell.visited {
+    background-color: #ADD8E6; /* Light Blue */
+    animation: visited-animation 0.5s forwards;
+}
+
+.cell.path {
+    background-color: #FFD700; /* Gold */
+    animation: path-animation 0.5s forwards;
+}
+
+@keyframes wall-animation {
+    from { transform: scale(0.5); }
+    to { transform: scale(1); }
+}
+
+@keyframes visited-animation {
+    0% {
+        transform: scale(0.3);
+        background-color: #00BFFF; /* Deep Sky Blue */
+        border-radius: 100%;
+    }
+    50% {
+        background-color: #87CEEB; /* Sky Blue */
+    }
+    100% {
+        transform: scale(1);
+        background-color: #ADD8E6; /* Light Blue */
+        border-radius: 0;
+    }
+}
+
+@keyframes path-animation {
+    0% {
+        transform: scale(0.6);
+        background-color: #FFFF00; /* Yellow */
+    }
+    100% {
+        transform: scale(1);
+        background-color: #FFD700; /* Gold */
+    }
+}

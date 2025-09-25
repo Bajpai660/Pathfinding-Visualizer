@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathfinding & Maze Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pathfinding & Maze Generation Visualizer</h1>
+    <div class="controls">
+        <button id="start-btn">Visualize Path</button>
+        <select id="algo-select">
+            <option value="bfs">BFS</option>
+            <option value="astar">A* Algorithm</option>
+        </select>
+        <button id="maze-btn">Generate Maze</button>
+        <button id="reset-btn">Reset Board</button>
+        <button id="clear-path-btn">Clear Path</button>
+    </div>
+    <div id="grid-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
